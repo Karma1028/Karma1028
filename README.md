@@ -1,118 +1,112 @@
-<p align="center">
-  <img src="assets/banner-v3.svg" alt="Tuhin Bhattacharya: data analyst and AI builder" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 483, Friday, 4 December 2026. Goa weather 33°C · Clear.">
+</picture>
 
-<h3 align="center">I find the story hiding in the data, then build the thing that lets people see it.</h3>
-
-<p align="center">
-  <a href="mailto:tuhin.gim@gmail.com"><img src="https://img.shields.io/badge/Email-tuhin.gim%40gmail.com-0b1020?style=for-the-badge&logo=gmail&logoColor=2dd4bf&labelColor=0b1020&color=151a33" alt="Email me"></a>
-  <a href="https://unique-rugelach-c75c88.netlify.app/"><img src="https://img.shields.io/badge/Live_demo-CLV_Story-0b1020?style=for-the-badge&logo=netlify&logoColor=a78bfa&labelColor=0b1020&color=151a33" alt="Open the live CLV demo"></a>
-  <img src="https://img.shields.io/badge/Status-open_to_roles-0b1020?style=for-the-badge&logo=target&logoColor=fbbf24&labelColor=0b1020&color=151a33" alt="Open to roles">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/ticker-night.svg">
+  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 518 contributions, TypeScript 46.9%, 8 public repos, 1 followers, 0-day streak.">
+</picture>
 
 <p align="center">
-  <img src="assets/about-v3.svg" alt="Terminal card: whoami, focus, shipped projects, hiring status" width="560">
-</p>
-
-<p align="center"><sub><b>ACTIVITY</b></sub></p>
-<p align="center">
-  <img src="assets/kpi-1-v2.svg" alt="Public repositories" width="140">
-  <img src="assets/kpi-2-v2.svg" alt="Commits in the last 12 months" width="140">
-  <img src="assets/kpi-3-v2.svg" alt="Languages used" width="140">
-  <img src="assets/kpi-4-v2.svg" alt="Contributions in the last 12 months" width="140">
-</p>
-<p align="center"><sub><b>WORK IN NUMBERS</b></sub></p>
-<p align="center">
-  <img src="assets/kpi-5-v2.svg" alt="9,134 customers modelled" width="140">
-  <img src="assets/kpi-6-v2.svg" alt="24 variables analysed" width="140">
-  <img src="assets/kpi-7-v2.svg" alt="10 dashboard views in KARMA-OS" width="140">
-  <img src="assets/kpi-8-v2.svg" alt="3 LLM providers wired" width="140">
-</p>
-
----
-
-## 🚀 What I've built
-
-<p align="center">
-  <a href="https://github.com/Karma1028/CLV_IBM-project"><img src="assets/card-clv-v3.svg" alt="Customer Lifetime Value: live data-science project, opens the repo" width="400"></a>
-  <a href="https://github.com/Karma1028/Stock_App"><img src="assets/card-quant-v3.svg" alt="Quant Terminal: Tata Motors research app, opens the repo" width="400"></a>
-  <a href="https://github.com/Karma1028/Karma-OS"><img src="assets/card-os-v3.svg" alt="KARMA-OS: personal AI operating system dashboard, opens the repo" width="400"></a>
-  <a href="https://github.com/Karma1028/hostel-vibes-radio"><img src="assets/card-radio-v3.svg" alt="Hostel Vibes Radio: live product, opens the repo" width="400"></a>
-  <img src="assets/card-case-v3.svg" alt="Case-Comp Engine (private)" width="400">
-  <img src="assets/card-reel-v3.svg" alt="Reel Crew (private)" width="400">
-</p>
-
-<p align="center"><sub>Cards link to the repos. The bottom row is private. Client and employer work stays private too, and I'm happy to walk through the thinking in an interview.</sub></p>
-
----
-
-## 🧭 Build log
-
-<p align="center">
-  <img src="assets/timeline-v3.svg" alt="Timeline of public repositories" width="440">
-</p>
-
----
-
-## 🧠 How I think
-
-| Principle | What it looks like in practice |
-|---|---|
-| **Say the uncertainty out loud** | 55% accuracy is reported as 55%. A $3.4M projection is labelled a projection. |
-| **Kill leakage before tuning** | I drop the columns that give the answer away *first*, then see how good the model really is. |
-| **If they can't click it, it isn't finished** | Every analysis ends as an app or a story a non-technical reader can use. |
-| **Agents are leverage, humans decide** | I wire LLMs into analysis workflows to speed up the boring parts, and keep a person on the call. |
-
----
-
-## 🧰 Toolbox
-
-<p align="center">
-  <img src="assets/langs-v3.svg" alt="Language breakdown" width="440">
+  <a href="https://github.com/Karma1028/molecules-metrics">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from molecules-metrics: One-time Spotify Auth Script + Setup Notes (filed 38 days ago). Fig. 1 halftone shows 518 contributions in the last 12 months; Fig. 2 busiest day: 109 contributions on 29 October 2026.">
+</picture>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=flat-square" alt="XGBoost">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white" alt="D3.js">
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <a href="https://github.com/Karma1028/CLV_IBM-project"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/article-clv-night.svg">
+  <img src="assets/times/article-clv-day.svg" width="49%" alt="DATA SCIENCE: 9,134 Customers, One Question: Who Pays The Bills?. Key stats: 9,134 customers, R² 0.68 cross-val, $1,378 mean error.">
+</picture></a>
+  <a href="https://github.com/Karma1028/Stock_App"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/article-quant-night.svg">
+  <img src="assets/times/article-quant-day.svg" width="49%" alt="MARKETS: After The Tata Motors Split, Did ML Beat Buy-And-Hold?. Key stats: 23 notebooks, 6 app pages, ~55% best accuracy.">
+</picture></a>
 </p>
-
----
-
-## 🌱 Recent activity
+<p align="center">
+  <a href="https://github.com/Karma1028/Karma-OS"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/article-os-night.svg">
+  <img src="assets/times/article-os-day.svg" width="49%" alt="AI SYSTEMS: Ten Dashboard Views Turn Daily Habits Into Data. Key stats: 10 views, React D3 · Zustand, 1 user: me.">
+</picture></a>
+  <a href="https://github.com/Karma1028/hostel-vibes-radio"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/article-radio-night.svg">
+  <img src="assets/times/article-radio-day.svg" width="49%" alt="CULTURE: Five Rooms, All Night: An Always-On Hostel Radio. Key stats: 5 rooms, Realtime Supabase, Hinglish all copy.">
+</picture></a>
+</p>
+<p align="center">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/article-case-night.svg">
+  <img src="assets/times/article-case-day.svg" width="49%" alt="STRATEGY: From Messy Case Brief To Defended Slide Deck (off the record, private repository). Key stats: HTML→PPTX native export, gates fidelity checks, loop auto-improve.">
+</picture>
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/article-reel-night.svg">
+  <img src="assets/times/article-reel-day.svg" width="49%" alt="MEDIA: Twenty-Four AI Agents Staff A Short-Video Desk (off the record, private repository). Key stats: 24 agents, local TTS + ASR, Remotion render.">
+</picture>
+</p>
 
 <p align="center">
-  <img src="assets/activity-v3.svg" alt="Contribution heatmap for the last 20 weeks" width="440">
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/markets-night.svg">
+  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 34, 12-week high 277). Top movers: TypeScript 46.9%, Python 28.9%, JavaScript 10.9%.">
+</picture>
+  <a href="https://github.com/Karma1028/Karma1028/issues/new?template=letter.yml"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/letters-night.svg">
+  <img src="assets/times/letters-day.svg" width="49%" alt="Letters to the Editor: No letters yet. Be the first to write in.">
+</picture></a>
 </p>
-<p align="center"><sub>Most of my work lives in private repos, so this shows public activity only.</sub></p>
 
----
+<table>
+  <tr>
+    <td width="52%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/classifieds-night.svg">
+  <img src="assets/times/classifieds-day.svg" width="100%" alt="Classifieds: Situation Wanted — Data analyst &amp; AI builder in Goa, India (contact on GitHub). Corrections — 55% accuracy reported as 55%; $3.4M projection labelled a projection.">
+</picture>
+    </td>
+    <td width="48%" valign="top">
+      <b>📮 Newsroom Desk &amp; Inquiries</b><br><br>
+      <b>Direct wire:</b> <a href="mailto:contact on GitHub"><code>contact on GitHub</code></a><br>
+      <b>Letters column:</b> <a href="https://github.com/Karma1028/Karma1028/issues/new?template=letter.yml">Submit a 140-character letter →</a><br>
+      <b>Looking for:</b> Data analyst, analytics engineering, or AI engineering roles where the analysis ends in a real decision.<br>
+      <sub><b>Ask me about:</b> <code>avoiding data leakage</code> · <code>why 55% accuracy can still matter</code> · <code>LSTM uncertainty with MC-dropout</code> · <code>turning models into customer segments</code> · <code>wiring LLM agents into analysis workflows</code></sub>
+    </td>
+  </tr>
+</table>
 
-## 🎯 Right now
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 18:58 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+</picture>
 
-- **Building:** a case-competition engine that turns a messy brief into a defended deck, and a crew of agents that makes short videos.
-- **Going deeper on:** uncertainty in forecasting (MC-dropout, GARCH) and statistical testing for business segments.
-- **Looking for:** a **data analyst, analytics engineering or AI engineering** role where the work ends in a decision someone actually makes.
+<details>
+  <summary><b>📰 How is this paper printed?</b></summary>
+  <br>
+  Every morning at <b>02:00 UTC (07:30 IST)</b> — and whenever a reader opens or edits a letter issue — <a href=".github/workflows/press.yml"><code>.github/workflows/press.yml</code></a> runs <a href="scripts/press.py"><code>scripts/press.py</code></a> on Python 3.12:
+  <ol>
+    <li><b>Live wire fetch:</b> Pulls GitHub GraphQL (<code>contributionCalendar</code>) + REST (repositories, byte-level language shares, commit dispatches, sanitized <code>letter</code> issues) + Open-Meteo live Goa weather via standard-library <code>urllib</code>.</li>
+    <li><b>Hot-metal SVG typesetting:</b> Measures exact glyph advance widths via <code>fontTools</code>, wraps headlines, justifies two-column body copy with per-line <code>word-spacing</code>, subsets OFL fonts (UnifrakturMaguntia, Playfair Display, Libre Caslon, IBM Plex Mono) to used glyphs only as embedded base64 WOFF, and composites SVG <code>feTurbulence</code> paper grain.</li>
+    <li><b>Day &amp; Night editions:</b> Prints 13 pieces × 2 palettes and binds them with HTML <code>&lt;picture&gt;</code> media queries so GitHub automatically serves newsprint paper in light mode and dark broadsheet ink in dark mode — zero JavaScript, zero external requests.</li>
+  </ol>
+</details>
 
-### 💬 Ask me about
-`avoiding data leakage` · `why 55% accuracy can still matter` · `LSTM uncertainty with MC-dropout` · `turning models into customer segments` · `wiring LLM agents into analysis workflows`
+<details>
+  <summary><b>🧩 Today’s puzzle</b></summary>
+  <br>
+  How many days has The Karma Times been counting editions since account creation on 9 August 2025?
+  <br><br>
+  <details>
+    <summary>Show answer</summary>
+    <p>Today is <b>Edition No. 483</b> (482 days elapsed since 2025-08-09).</p>
+  </details>
+</details>
 
----
-
-<h3 align="center">Let's talk 📬</h3>
-
-<p align="center">
-  <a href="mailto:tuhin.gim@gmail.com"><b>tuhin.gim@gmail.com</b></a><br>
-  <sub>I reply. Charts above regenerate daily from my GitHub data, no third-party widgets.</sub>
-</p>
+<details>
+  <summary><b>🗞️ Back issues</b></summary>
+  <br>
+  Full front-page lead archive (up to 60 editions): <a href="archive/README.md"><b>archive/README.md</b></a><br>
+  Recent editions: <a href="archive/2026-12-04.svg">2026-12-04</a>
+</details>

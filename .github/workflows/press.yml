@@ -1,0 +1,47 @@
+name: Print The Karma Times
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+  issues:
+    types: [opened, edited, labeled, unlabeled, closed]
+  push:
+    branches: [main]
+    paths: ["scripts/press.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: karma-times-press
+  cancel-in-progress: false
+
+jobs:
+  press:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install typesetting dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run morning press
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PRESS_CONTACT: ${{ vars.PRESS_CONTACT }}
+        run: python scripts/press.py
+
+      - name: Commit printed edition
+        run: |
+          EDITION=$(python -c "import datetime as dt; ist=dt.timezone(dt.timedelta(hours=5,minutes=30)); print((dt.datetime.now(ist).date()-dt.date(2025,8,9)).days+1)")
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/times/ archive/ data/history.json README.md
+          git diff --staged --quiet || git commit -m "press: edition ${EDITION}"
+          git push

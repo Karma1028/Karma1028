@@ -1,0 +1,13 @@
+name: Letter to the editor
+description: Send a short note (max 140 characters) for print on The Karma Times front page.
+title: "Letter: "
+labels: ["letter"]
+body:
+  - type: textarea
+    id: letter
+    attributes:
+      label: Your letter (max 140 characters)
+      description: Plain text only — links, @mentions, and HTML are stripped at the copy desk.
+      placeholder: "Write your note to the editor..."
+    validations:
+      required: true
