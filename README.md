@@ -1,18 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
-  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 483, Friday, 4 December 2026. Goa weather 33°C · Clear.">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 483, Friday, 4 December 2026. Goa weather 30°C · Clear.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/ticker-night.svg">
-  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 518 contributions, TypeScript 46.9%, 8 public repos, 1 followers, 0-day streak.">
+  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 228 contributions, TypeScript 46.9%, 8 public repos, 1 followers, 1-day streak.">
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Karma1028/molecules-metrics">
+  <a href="https://github.com/Karma1028/Karma1028">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from molecules-metrics: One-time Spotify Auth Script + Setup Notes (filed 38 days ago). Fig. 1 halftone shows 518 contributions in the last 12 months; Fig. 2 busiest day: 109 contributions on 29 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: The Karma Times, a Self-printing Daily Newspaper Profile README (filed 1 min ago). Fig. 1 halftone shows 228 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -51,7 +51,7 @@
 <p align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/markets-night.svg">
-  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 34, 12-week high 277). Top movers: TypeScript 46.9%, Python 28.9%, JavaScript 10.9%.">
+  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 14, 12-week high 60). Top movers: TypeScript 46.9%, Python 28.9%, JavaScript 10.9%.">
 </picture>
   <a href="https://github.com/Karma1028/Karma1028/issues/new?template=letter.yml"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/letters-night.svg">
@@ -79,7 +79,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 18:58 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 19:16 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
