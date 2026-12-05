@@ -5,14 +5,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/ticker-night.svg">
-  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 229 contributions, TypeScript 44.5%, 8 public repos, 1 followers, 2-day streak.">
+  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 229 contributions, TypeScript 44.4%, 8 public repos, 1 followers, 2-day streak.">
 </picture>
 
 <p align="center">
   <a href="https://github.com/Karma1028/Karma1028">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 1 min ago). Fig. 1 halftone shows 229 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 6 hrs ago). Fig. 1 halftone shows 229 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -51,7 +51,7 @@
 <p align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/markets-night.svg">
-  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 14, 12-week high 60). Top movers: TypeScript 44.5%, Python 32.6%, JavaScript 10.4%.">
+  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 14, 12-week high 60). Top movers: TypeScript 44.4%, Python 32.7%, JavaScript 10.4%.">
 </picture>
   <a href="https://github.com/Karma1028/Karma1028/issues/new?template=letter.yml"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/letters-night.svg">
@@ -83,7 +83,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 09:39 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 15:46 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
