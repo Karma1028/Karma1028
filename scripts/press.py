@@ -1945,6 +1945,7 @@ def generate_readme(data: dict, snap: dict, alts: dict[str, str], archive_dates:
 {_pic("classifieds", alts["classifieds"], "100%")}
     </td>
     <td width="48%" valign="top">
+      <p align="center">{_pic("editor", "Halftone portrait of the editor, Tuhin Bhattacharya, printed in dots from a photo by scripts/portrait.py", "220")}</p>
       <b>📮 Newsroom Desk &amp; Inquiries</b><br><br>
       <b>Direct wire:</b> <a href="mailto:{CONTACT}"><code>{CONTACT}</code></a><br>
       <b>Letters column:</b> <a href="{letter_url}">Submit a 140-character letter →</a><br>
