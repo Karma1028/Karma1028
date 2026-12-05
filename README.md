@@ -1,18 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
-  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 483, Friday, 4 December 2026. Goa weather 30°C · Clear.">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 484, Saturday, 5 December 2026. Goa weather 31°C · Clear.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/ticker-night.svg">
-  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 228 contributions, TypeScript 46.9%, 8 public repos, 1 followers, 1-day streak.">
+  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 229 contributions, TypeScript 44.5%, 8 public repos, 1 followers, 2-day streak.">
 </picture>
 
 <p align="center">
   <a href="https://github.com/Karma1028/Karma1028">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: The Karma Times, a Self-printing Daily Newspaper Profile README (filed 1 min ago). Fig. 1 halftone shows 228 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 1 min ago). Fig. 1 halftone shows 229 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -51,7 +51,7 @@
 <p align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/markets-night.svg">
-  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 14, 12-week high 60). Top movers: TypeScript 46.9%, Python 28.9%, JavaScript 10.9%.">
+  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 14, 12-week high 60). Top movers: TypeScript 44.5%, Python 32.6%, JavaScript 10.4%.">
 </picture>
   <a href="https://github.com/Karma1028/Karma1028/issues/new?template=letter.yml"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/letters-night.svg">
@@ -68,6 +68,10 @@
 </picture>
     </td>
     <td width="48%" valign="top">
+      <p align="center"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/times/editor-night.svg">
+  <img src="assets/times/editor-day.svg" width="220" alt="Halftone portrait of the editor, Tuhin Bhattacharya, printed in dots from a photo by scripts/portrait.py">
+</picture></p>
       <b>📮 Newsroom Desk &amp; Inquiries</b><br><br>
       <b>Direct wire:</b> <a href="mailto:contact on GitHub"><code>contact on GitHub</code></a><br>
       <b>Letters column:</b> <a href="https://github.com/Karma1028/Karma1028/issues/new?template=letter.yml">Submit a 140-character letter →</a><br>
@@ -79,7 +83,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 19:16 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 09:39 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
@@ -96,11 +100,11 @@
 <details>
   <summary><b>🧩 Today’s puzzle</b></summary>
   <br>
-  How many days has The Karma Times been counting editions since account creation on 9 August 2025?
+  How many weekly contributions were logged at the 12-week peak on the Markets index chart?
   <br><br>
   <details>
     <summary>Show answer</summary>
-    <p>Today is <b>Edition No. 483</b> (482 days elapsed since 2025-08-09).</p>
+    <p><b>60 contributions</b> in a single Monday–Sunday week.</p>
   </details>
 </details>
 
@@ -108,5 +112,5 @@
   <summary><b>🗞️ Back issues</b></summary>
   <br>
   Full front-page lead archive (up to 60 editions): <a href="archive/README.md"><b>archive/README.md</b></a><br>
-  Recent editions: <a href="archive/2026-12-04.svg">2026-12-04</a>
+  Recent editions: <a href="archive/2026-12-05.svg">2026-12-05</a> · <a href="archive/2026-12-04.svg">2026-12-04</a>
 </details>
