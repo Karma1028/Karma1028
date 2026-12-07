@@ -1,18 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
-  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 485, Sunday, 6 December 2026. Goa weather 32°C · Cloudy.">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 486, Monday, 7 December 2026. Goa weather 30°C · Clear.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/ticker-night.svg">
-  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 229 contributions, TypeScript 44.4%, 8 public repos, 1 followers, 2-day streak.">
+  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 228 contributions, TypeScript 44.4%, 8 public repos, 1 followers, 0-day streak.">
 </picture>
 
 <p align="center">
   <a href="https://github.com/Karma1028/Karma1028">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed yesterday). Fig. 1 halftone shows 229 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 2 days ago). Fig. 1 halftone shows 228 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -51,7 +51,7 @@
 <p align="center">
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/markets-night.svg">
-  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 0, 12-week average 14, 12-week high 60). Top movers: TypeScript 44.4%, Python 32.7%, JavaScript 10.4%.">
+  <img src="assets/times/markets-day.svg" width="49%" alt="Markets: KRMA 12-week contribution index across 12 complete weeks (latest complete week 2, 12-week average 12, 12-week high 60). Top movers: TypeScript 44.4%, Python 32.7%, JavaScript 10.4%.">
 </picture>
   <a href="https://github.com/Karma1028/Karma1028/issues/new?template=letter.yml"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/letters-night.svg">
@@ -83,7 +83,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 15:27 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 16:32 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
@@ -100,11 +100,11 @@
 <details>
   <summary><b>🧩 Today’s puzzle</b></summary>
   <br>
-  Which language gained the most byte share in public repositories this week?
+  What was the busiest single day on the 12-month contribution calendar shown in Fig. 1?
   <br><br>
   <details>
     <summary>Show answer</summary>
-    <p><b>Python</b> (+3.8 percentage points vs last week).</p>
+    <p><b>2026-10-26</b> with <b>59 contributions</b> in a single day (out of 228 across the year).</p>
   </details>
 </details>
 
@@ -112,5 +112,5 @@
   <summary><b>🗞️ Back issues</b></summary>
   <br>
   Full front-page lead archive (up to 60 editions): <a href="archive/README.md"><b>archive/README.md</b></a><br>
-  Recent editions: <a href="archive/2026-12-06.svg">2026-12-06</a> · <a href="archive/2026-12-05.svg">2026-12-05</a> · <a href="archive/2026-12-04.svg">2026-12-04</a>
+  Recent editions: <a href="archive/2026-12-07.svg">2026-12-07</a> · <a href="archive/2026-12-06.svg">2026-12-06</a> · <a href="archive/2026-12-05.svg">2026-12-05</a> · <a href="archive/2026-12-04.svg">2026-12-04</a>
 </details>
