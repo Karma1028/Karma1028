@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
-  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 489, Thursday, 10 December 2026. Goa weather 27°C · Cloudy.">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 490, Friday, 11 December 2026. Goa weather 26°C · Clear.">
 </picture>
 
 <picture>
@@ -12,7 +12,7 @@
   <a href="https://github.com/Karma1028/Karma1028">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 5 days ago). Fig. 1 halftone shows 228 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 6 days ago). Fig. 1 halftone shows 228 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -83,7 +83,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 21:57 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 23:13 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
@@ -100,11 +100,11 @@
 <details>
   <summary><b>🧩 Today’s puzzle</b></summary>
   <br>
-  How many weekly contributions were logged at the 12-week peak on the Markets index chart?
+  Which language gained the most byte share in public repositories this week?
   <br><br>
   <details>
     <summary>Show answer</summary>
-    <p><b>60 contributions</b> in a single Monday–Sunday week.</p>
+    <p><b>Python</b> (+3.8 percentage points vs last week).</p>
   </details>
 </details>
 
@@ -112,5 +112,5 @@
   <summary><b>🗞️ Back issues</b></summary>
   <br>
   Full front-page lead archive (up to 60 editions): <a href="archive/README.md"><b>archive/README.md</b></a><br>
-  Recent editions: <a href="archive/2026-12-10.svg">2026-12-10</a> · <a href="archive/2026-12-09.svg">2026-12-09</a> · <a href="archive/2026-12-08.svg">2026-12-08</a> · <a href="archive/2026-12-07.svg">2026-12-07</a> · <a href="archive/2026-12-06.svg">2026-12-06</a> · <a href="archive/2026-12-05.svg">2026-12-05</a> · <a href="archive/2026-12-04.svg">2026-12-04</a>
+  Recent editions: <a href="archive/2026-12-11.svg">2026-12-11</a> · <a href="archive/2026-12-10.svg">2026-12-10</a> · <a href="archive/2026-12-09.svg">2026-12-09</a> · <a href="archive/2026-12-08.svg">2026-12-08</a> · <a href="archive/2026-12-07.svg">2026-12-07</a> · <a href="archive/2026-12-06.svg">2026-12-06</a> · <a href="archive/2026-12-05.svg">2026-12-05</a>
 </details>
