@@ -2,6 +2,7 @@
 
 Front-page lead dispatches archived daily at press time (newest 60 issues kept).
 
+- [2026-12-13](2026-12-13.svg)
 - [2026-12-12](2026-12-12.svg)
 - [2026-12-11](2026-12-11.svg)
 - [2026-12-10](2026-12-10.svg)
