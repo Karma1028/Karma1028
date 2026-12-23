@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
-  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 501, Tuesday, 22 December 2026. Goa weather 32°C · Clear.">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 502, Wednesday, 23 December 2026. Goa weather 33°C · Cloudy.">
 </picture>
 
 <picture>
@@ -12,7 +12,7 @@
   <a href="https://github.com/Karma1028/Karma1028">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 17 days ago). Fig. 1 halftone shows 220 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 18 days ago). Fig. 1 halftone shows 220 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -83,7 +83,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 14:01 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 13:54 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
@@ -100,11 +100,11 @@
 <details>
   <summary><b>🧩 Today’s puzzle</b></summary>
   <br>
-  What was the busiest single day on the 12-month contribution calendar shown in Fig. 1?
+  Across the public Quant Terminal and CLV articles, why is 55% directional accuracy printed alongside R² 0.68?
   <br><br>
   <details>
     <summary>Show answer</summary>
-    <p><b>2026-10-26</b> with <b>59 contributions</b> in a single day (out of 220 across the year).</p>
+    <p>Because equity return direction after the Tata Motors demerger is noisy (~<b>55%</b> best accuracy across 23 notebooks), whereas cross-sectional customer lifetime value across <b>9,134</b> customers reaches <b>R² 0.68</b> — both numbers are reported without cherry-picking.</p>
   </details>
 </details>
 
@@ -112,5 +112,5 @@
   <summary><b>🗞️ Back issues</b></summary>
   <br>
   Full front-page lead archive (up to 60 editions): <a href="archive/README.md"><b>archive/README.md</b></a><br>
-  Recent editions: <a href="archive/2026-12-22.svg">2026-12-22</a> · <a href="archive/2026-12-21.svg">2026-12-21</a> · <a href="archive/2026-12-20.svg">2026-12-20</a> · <a href="archive/2026-12-19.svg">2026-12-19</a> · <a href="archive/2026-12-18.svg">2026-12-18</a> · <a href="archive/2026-12-17.svg">2026-12-17</a> · <a href="archive/2026-12-16.svg">2026-12-16</a>
+  Recent editions: <a href="archive/2026-12-23.svg">2026-12-23</a> · <a href="archive/2026-12-22.svg">2026-12-22</a> · <a href="archive/2026-12-21.svg">2026-12-21</a> · <a href="archive/2026-12-20.svg">2026-12-20</a> · <a href="archive/2026-12-19.svg">2026-12-19</a> · <a href="archive/2026-12-18.svg">2026-12-18</a> · <a href="archive/2026-12-17.svg">2026-12-17</a>
 </details>
