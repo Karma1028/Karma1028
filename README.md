@@ -1,18 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
-  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 502, Wednesday, 23 December 2026. Goa weather 33°C · Cloudy.">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 503, Thursday, 24 December 2026. Goa weather 32°C · Clear.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/ticker-night.svg">
-  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 220 contributions, TypeScript 47.5%, 7 public repos, 1 followers, 0-day streak.">
+  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 221 contributions, TypeScript 47.5%, 7 public repos, 1 followers, 1-day streak.">
 </picture>
 
 <p align="center">
-  <a href="https://github.com/Karma1028/Karma1028">
+  <a href="https://github.com/Karma1028/molecules-metrics">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from Karma1028: Halftone Editor Portrait Drawn in Code, Plus Avatar (filed 18 days ago). Fig. 1 halftone shows 220 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from molecules-metrics: Hide the Vehicle Number Plate in roll-33 (filed 11 hrs ago). Fig. 1 halftone shows 221 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -83,7 +83,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 13:54 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 13:52 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
@@ -100,11 +100,11 @@
 <details>
   <summary><b>🧩 Today’s puzzle</b></summary>
   <br>
-  Across the public Quant Terminal and CLV articles, why is 55% directional accuracy printed alongside R² 0.68?
+  How many days has The Karma Times been counting editions since account creation on 9 August 2025?
   <br><br>
   <details>
     <summary>Show answer</summary>
-    <p>Because equity return direction after the Tata Motors demerger is noisy (~<b>55%</b> best accuracy across 23 notebooks), whereas cross-sectional customer lifetime value across <b>9,134</b> customers reaches <b>R² 0.68</b> — both numbers are reported without cherry-picking.</p>
+    <p>Today is <b>Edition No. 503</b> (502 days elapsed since 2025-08-09).</p>
   </details>
 </details>
 
@@ -112,5 +112,5 @@
   <summary><b>🗞️ Back issues</b></summary>
   <br>
   Full front-page lead archive (up to 60 editions): <a href="archive/README.md"><b>archive/README.md</b></a><br>
-  Recent editions: <a href="archive/2026-12-23.svg">2026-12-23</a> · <a href="archive/2026-12-22.svg">2026-12-22</a> · <a href="archive/2026-12-21.svg">2026-12-21</a> · <a href="archive/2026-12-20.svg">2026-12-20</a> · <a href="archive/2026-12-19.svg">2026-12-19</a> · <a href="archive/2026-12-18.svg">2026-12-18</a> · <a href="archive/2026-12-17.svg">2026-12-17</a>
+  Recent editions: <a href="archive/2026-12-24.svg">2026-12-24</a> · <a href="archive/2026-12-23.svg">2026-12-23</a> · <a href="archive/2026-12-22.svg">2026-12-22</a> · <a href="archive/2026-12-21.svg">2026-12-21</a> · <a href="archive/2026-12-20.svg">2026-12-20</a> · <a href="archive/2026-12-19.svg">2026-12-19</a> · <a href="archive/2026-12-18.svg">2026-12-18</a>
 </details>
