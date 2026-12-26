@@ -1,18 +1,18 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/masthead-night.svg">
-  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 504, Friday, 25 December 2026. Goa weather 30°C · Cloudy.">
+  <img src="assets/times/masthead-day.svg" width="100%" alt="The Karma Times, edition 505, Saturday, 26 December 2026. Goa weather 30°C · Cloudy.">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/ticker-night.svg">
-  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 221 contributions, TypeScript 47.5%, 7 public repos, 1 followers, 1-day streak.">
+  <img src="assets/times/ticker-day.svg" width="100%" alt="Live ticker: KRMA 221 contributions, TypeScript 47.5%, 7 public repos, 1 followers, 0-day streak.">
 </picture>
 
 <p align="center">
   <a href="https://github.com/Karma1028/molecules-metrics">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/lead-night.svg">
-  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from molecules-metrics: Hide the Vehicle Number Plate in roll-33 (filed yesterday). Fig. 1 halftone shows 221 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
+  <img src="assets/times/lead-day.svg" width="100%" alt="Lead story from molecules-metrics: Hide the Vehicle Number Plate in roll-33 (filed 2 days ago). Fig. 1 halftone shows 221 contributions in the last 12 months; Fig. 2 busiest day: 59 contributions on 26 October 2026.">
 </picture>
   </a>
 </p>
@@ -83,7 +83,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/times/colophon-night.svg">
-  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 14:09 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
+  <img src="assets/times/colophon-day.svg" width="100%" alt="COLOPHON — This paper is set in UnifrakturMaguntia, Playfair Display, Libre Caslon and IBM Plex Mono, printed daily at 13:44 IST by a GitHub Action, typeset by Python into SVG. No JavaScript was harmed.">
 </picture>
 
 <details>
@@ -100,11 +100,11 @@
 <details>
   <summary><b>🧩 Today’s puzzle</b></summary>
   <br>
-  How many weekly contributions were logged at the 12-week peak on the Markets index chart?
+  Which language holds the largest byte share across public non-fork repositories today, and by what margin over #2?
   <br><br>
   <details>
     <summary>Show answer</summary>
-    <p><b>60 contributions</b> in a single Monday–Sunday week.</p>
+    <p><b>TypeScript</b> at <b>47.5%</b>, ahead of <b>Python</b> (33.8%) by <b>13.7 percentage points</b>.</p>
   </details>
 </details>
 
@@ -112,5 +112,5 @@
   <summary><b>🗞️ Back issues</b></summary>
   <br>
   Full front-page lead archive (up to 60 editions): <a href="archive/README.md"><b>archive/README.md</b></a><br>
-  Recent editions: <a href="archive/2026-12-25.svg">2026-12-25</a> · <a href="archive/2026-12-24.svg">2026-12-24</a> · <a href="archive/2026-12-23.svg">2026-12-23</a> · <a href="archive/2026-12-22.svg">2026-12-22</a> · <a href="archive/2026-12-21.svg">2026-12-21</a> · <a href="archive/2026-12-20.svg">2026-12-20</a> · <a href="archive/2026-12-19.svg">2026-12-19</a>
+  Recent editions: <a href="archive/2026-12-26.svg">2026-12-26</a> · <a href="archive/2026-12-25.svg">2026-12-25</a> · <a href="archive/2026-12-24.svg">2026-12-24</a> · <a href="archive/2026-12-23.svg">2026-12-23</a> · <a href="archive/2026-12-22.svg">2026-12-22</a> · <a href="archive/2026-12-21.svg">2026-12-21</a> · <a href="archive/2026-12-20.svg">2026-12-20</a>
 </details>
